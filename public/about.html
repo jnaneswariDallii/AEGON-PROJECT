@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | AEGON</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/about.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<svg style="position:absolute; width:0; height:0; overflow:hidden;">
+    <defs>
+        <symbol id="icon-chevron-down" viewBox="0 0 24 24">
+            <path d="M6 9l6 6 6-6" />
+        </symbol>
+        <symbol id="icon-search" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="7" />
+            <path d="M21 21l-4.3-4.3" />
+        </symbol>
+        <symbol id="icon-heart" viewBox="0 0 24 24">
+            <path
+                d="M12 20.5s-7.5-4.6-9.8-9.2C.6 7.8 2.4 4 6.2 4c2.1 0 3.6 1.2 4.5 2.6C11.5 5.2 13 4 15.1 4c3.8 0 5.6 3.8 4 7.3-2.3 4.6-9.8 9.2-9.8 9.2Z" />
+        </symbol>
+        <symbol id="icon-cart" viewBox="0 0 24 24">
+            <circle cx="9" cy="21" r="1.4" />
+            <circle cx="18" cy="21" r="1.4" />
+            <path d="M2 3h2l2.6 12.6a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L21 8H6" />
+        </symbol>
+        <symbol id="icon-user" viewBox="0 0 24 24">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4 21c1.5-4.5 5-6 8-6s6.5 1.5 8 6" />
+        </symbol>
+        <symbol id="icon-star" viewBox="0 0 24 24">
+            <path d="M12 2.5l2.9 6 6.6.8-4.8 4.6 1.2 6.6L12 17.6l-5.9 3 1.2-6.6-4.8-4.6 6.6-.8Z" />
+        </symbol>
+        <symbol id="icon-menu" viewBox="0 0 24 24">
+            <path d="M3 6h18M3 12h18M3 18h18" />
+        </symbol>
+        <symbol id="icon-close" viewBox="0 0 24 24">
+            <path d="M6 6l12 12M18 6L6 18" />
+        </symbol>
+        <symbol id="icon-check" viewBox="0 0 24 24">
+            <path d="M5 13l4 4L19 7" />
+        </symbol>
+        <symbol id="icon-truck" viewBox="0 0 24 24">
+            <path d="M2 7h11v9H2z" />
+            <path d="M13 10h4l4 3v3h-8z" />
+            <circle cx="7" cy="18" r="1.6" />
+            <circle cx="17.5" cy="18" r="1.6" />
+        </symbol>
+        <symbol id="icon-shield" viewBox="0 0 24 24">
+            <path d="M12 3l7 3v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6Z" />
+            <path d="M9 12l2 2 4-4" />
+        </symbol>
+        <symbol id="icon-tag" viewBox="0 0 24 24">
+            <path d="M12 3h6a2 2 0 0 1 2 2v6l-9 9-8-8 9-9Z" />
+            <circle cx="15" cy="7" r="1.4" />
+        </symbol>
+        <symbol id="icon-headset" viewBox="0 0 24 24">
+            <path d="M4 13v-1a8 8 0 0 1 16 0v1" />
+            <rect x="2.5" y="13" width="4" height="6" rx="1.5" />
+            <rect x="17.5" y="13" width="4" height="6" rx="1.5" />
+            <path d="M20 19a4 4 0 0 1-4 3h-2" />
+        </symbol>
+        <symbol id="icon-instagram" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.3" cy="6.7" r="1" />
+        </symbol>
+        <symbol id="icon-facebook" viewBox="0 0 24 24">
+            <path d="M14 9h3V5h-3a4 4 0 0 0-4 4v2H7v4h3v6h4v-6h3l1-4h-4v-2c0-.6.4-1 1-1Z" />
+        </symbol>
+        <symbol id="icon-twitter" viewBox="0 0 24 24">
+            <path
+                d="M21 5.5c-.8.4-1.6.6-2.5.8a4.3 4.3 0 0 0-7.3 3.9A12.2 12.2 0 0 1 2.5 4.9a4.3 4.3 0 0 0 1.3 5.7c-.7 0-1.4-.2-2-.5v.1a4.3 4.3 0 0 0 3.4 4.2c-.6.2-1.3.2-2 .1a4.3 4.3 0 0 0 4 3A8.6 8.6 0 0 1 1 19.5 12.2 12.2 0 0 0 7.6 21.5c7.9 0 12.3-6.6 12.3-12.3v-.6c.8-.6 1.6-1.4 2.1-2.3Z" />
+        </symbol>
+        <symbol id="icon-youtube" viewBox="0 0 24 24">
+            <rect x="2" y="5" width="20" height="14" rx="4" />
+            <path d="M10 9l6 3-6 3Z" />
+        </symbol>
+        <symbol id="icon-apple" viewBox="0 0 24 24">
+            <path
+                d="M16.4 2.4c.1 1-.3 2-.9 2.7-.6.7-1.6 1.3-2.6 1.2-.1-1 .4-2 1-2.7.6-.7 1.6-1.2 2.5-1.2ZM19.8 17c-.5 1.1-.8 1.6-1.4 2.6-.9 1.4-2.2 3.1-3.7 3.1-1.4 0-1.7-.9-3.5-.9-1.8 0-2.2.9-3.5.9-1.5 0-2.7-1.5-3.6-2.9C2 16.9 1.5 12.6 3.3 10c1.1-1.6 2.7-2.6 4.2-2.6 1.5 0 2.4.9 3.6.9 1.2 0 1.9-.9 3.6-.9 1.3 0 2.7.7 3.7 1.9-3.3 1.8-2.7 6.4 1.4 7.7Z" />
+        </symbol>
+        <symbol id="icon-play" viewBox="0 0 24 24">
+            <path d="M5 3.5v17l14-8.5Z" />
+        </symbol>
+        <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+            <path d="M5 12h14M13 6l6 6-6 6" />
+        </symbol>
+        <symbol id="icon-leaf" viewBox="0 0 24 24">
+            <path d="M4 20c8-1 14-7 15-15C11 5 5 11 4 20Z" />
+        </symbol>
+        <symbol id="icon-clock" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 7v5l3.5 2" />
+        </symbol>
+        <symbol id="icon-percent" viewBox="0 0 24 24">
+            <circle cx="7" cy="7" r="2.3" />
+            <circle cx="17" cy="17" r="2.3" />
+            <path d="M18 6L6 18" />
+        </symbol>
+        <symbol id="icon-basket" viewBox="0 0 24 24">
+            <path d="M4 9h16l-1.6 10.2a2 2 0 0 1-2 1.8H7.6a2 2 0 0 1-2-1.8Z" />
+            <path d="M8 9V7a4 4 0 0 1 8 0v2" />
+        </symbol>
+        <symbol id="icon-carrot" viewBox="0 0 24 24">
+            <path d="M9 21c6-1 11-6 12-12-4 .5-7 2-9 5-2-1-4-1-6 1 1 2 1 4 3 6Z" />
+            <path d="M15 3l2 2M18 4l2 2M13 5l1.5 1.5" />
+        </symbol>
+        <symbol id="icon-milk" viewBox="0 0 24 24">
+            <path d="M9 3h6v3l2 3v10a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V9l2-3Z" />
+            <path d="M7.5 13h9" />
+        </symbol>
+        <symbol id="icon-bread" viewBox="0 0 24 24">
+            <path d="M4 12c0-4 3-8 8-8s8 4 8 8-2 4-8 4-8 0-8-4Z" />
+            <path d="M9 9v6M12 8v7M15 9v6" />
+        </symbol>
+        <symbol id="icon-chips" viewBox="0 0 24 24">
+            <path d="M6 3h12l1.5 15a2 2 0 0 1-2 2.2H6.5a2 2 0 0 1-2-2.2Z" />
+            <path d="M9 3v4M15 3v4" />
+        </symbol>
+        <symbol id="icon-bottle" viewBox="0 0 24 24">
+            <path d="M10 2h4v3l1.5 2.5V20a2 2 0 0 1-2 2h-3a2 2 0 0 1-2-2V7.5L10 5Z" />
+        </symbol>
+        <symbol id="icon-soap" viewBox="0 0 24 24">
+            <rect x="6" y="8" width="12" height="13" rx="3" />
+            <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+        </symbol>
+        <symbol id="icon-home" viewBox="0 0 24 24">
+            <path d="M4 11l8-7 8 7" />
+            <path d="M6 10v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-9" />
+        </symbol>
+        <symbol id="icon-fish" viewBox="0 0 24 24">
+            <path d="M3 12c4-5 12-6 18-2-6 4-14 3-18-2Z" />
+        </symbol>
+        <symbol id="icon-mail" viewBox="0 0 24 24">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="M4 6l8 7 8-7" />
+        </symbol>
+        <symbol id="icon-phone" viewBox="0 0 24 24">
+            <path
+                d="M6 3h3l1.5 4-2 2a13 13 0 0 0 6.5 6.5l2-2 4 1.5v3a2 2 0 0 1-2.2 2C10.6 20.5 3.5 13.4 4 5.2A2 2 0 0 1 6 3Z" />
+        </symbol>
+    </defs>
+</svg>
+
+<body>
+
+    <div class="announcement">
+
+        <marquee>
+
+            <i class="fa-solid fa-truck fa-flip-horizontal"></i>
+
+            <strong>Free Delivery</strong>
+
+            on your first order —
+
+            use code
+
+            <strong>WELCOME50</strong>
+
+            for 50% OFF!
+
+        </marquee>
+
+    </div>
+
+    <!-- Header -->
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <div class="logo-box">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+                <h1>AEGON</h1>
+            </a>
+            <input type="checkbox" id="menu">
+            <label for="menu" class="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a class="active" href="about.html">About</a></li>
+                    <li class="dropdown">
+                        <a href="product.html">
+                            Categories
+                            <i class="fa-solid fa-angle-down"></i>
+                        </a>
+                        <div class="mega-menu">
+                            <div class="column">
+                                <h3>Fresh Produce</h3>
+                                <a href="product.html#vegetables">Vegetables</a>
+                                <a href="product.html#fruits">Fruits</a>
+                                <a href="product.html#groceries">Groceries</a>
+                            </div>
+                            <div class="column">
+                                <h3>Dairy & Bakery</h3>
+                                <a href="product.html#dairy">Dairy</a>
+                                <a href="product.html#bakery">Bakery</a>
+                                <a href="product.html#frozen-foods">Frozen Foods</a>
+                            </div>
+                            <div class="column">
+                                <h3>Snacks & More</h3>
+                                <a href="product.html#snacks">Snacks</a>
+                                <a href="product.html#beverages">Beverages</a>
+                                <a href="product.html#personal-care">Personal Care</a>
+                                <a href="product.html#household">Household</a>
+                            </div>
+                        </div>
+                    </li>
+                    <li><a href="product.html">Products</a></li>
+                    <li><a href="offer.html">Offers</a></li>
+                    <li><a href="cart.html">Cart
+                            <span class="badge badge--gradient" style="padding:0.1em 0.55em; font-size:10px; margin-left:4px; vertical-align:2px;"><span data-cart-count>0</span></span>
+                        </a></li>
+                </ul>
+            </nav>
+
+            <div class="profile">
+                <i class="fa-regular fa-circle-user"></i>
+                <div class="profile-menu" data-account-panel>
+                    <a href="login.html">Login</a>
+                    <a href="signup.html">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <section class="page-banner" aria-labelledby="about-hero-title">
+
+        <div class="floating-shapes" aria-hidden="true">
+            <span class="anim-float-slow shape-primary"></span>
+            <span class="anim-float shape-accent"></span>
+        </div>
+
+        <div class="container2">
+
+            <ul class="breadcrumb">
+                <li><a href="index.html">Home</a></li>
+                <li>/</li>
+                <li><a href="#about" class="active">About</a></li>
+            </ul>
+
+            <div class="hero-eyebrow">
+                <svg class="icon" width="14" height="14" aria-hidden="true">
+                    <use href="#icon-leaf"></use>
+                </svg>
+                <span>Our Story</span>
+            </div>
+
+            <h1 id="about-hero-title">
+                Delivering
+                <span class="text-gradient">Freshness</span>
+                to Every Doorstep
+            </h1>
+
+            <p>
+                AEGON was built on one simple idea — grocery shopping should be fast,
+                fresh and effortless. Here's what drives us every single day.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <section class="section" id="about-aegon">
+
+        <div class="container2">
+
+            <div class="section-head">
+
+                <span class="eyebrow">About AEGON</span>
+
+                <h2>A New Standard for Grocery Delivery</h2>
+
+                <p>
+                    Founded with a simple obsession — freshness that never waits —
+                    AEGON connects local dark-stores, verified suppliers and a trained
+                    delivery fleet into one seamless experience. From the first tap to
+                    the knock on your door, every step is designed around speed,
+                    quality and trust. Today, AEGON serves millions of households
+                    across the country, delivering farm-fresh produce, dairy and daily
+                    essentials in as little as ten minutes.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="mission-section" id="mission-vision">
+
+        <div class="container2">
+
+            <div class="section-head">
+                <span class="eyebrow">Our Purpose</span>
+                <h2>Mission & Vision</h2>
+            </div>
+
+            <div class="mission-vision">
+
+                <!-- Mission -->
+
+                <div class="card">
+
+                    <div class="icon">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+
+                    <h3>Our Mission</h3>
+
+                    <p>
+                        To make fresh groceries accessible to every household
+                        in minutes, not hours—without compromising on quality,
+                        price or the planet.
+                    </p>
+
+                </div>
+
+                <!-- Vision -->
+
+                <div class="cards">
+
+                    <div class="icon">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+
+                    <h3>Our Vision</h3>
+
+                    <p>
+                        To become the most trusted grocery partner in every city
+                        we serve, powered by technology, sustainability and
+                        genuine care for our communities.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="why-section" id="why-us">
+
+        <div class="container2">
+
+            <div class="section-head">
+
+                <span class="eyebrow">Why Choose AEGON</span>
+
+                <h2>The AEGON Difference</h2>
+
+                <p>
+                    We obsess over the details so your groceries arrive
+                    fast, fresh and exactly as ordered.
+                </p>
+
+            </div>
+
+            <div class="feature-grid">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <span class="feature-card__icon"><svg class="icon" width="28" height="28" aria-hidden="true">
+                                <use href="#icon-clock"></use>
+                            </svg></span>
+                    </div>
+
+                    <h3>10-Minute Delivery</h3>
+
+                    <p>
+                        Our dark-store network keeps essentials minutes
+                        away from every neighborhood.
+                    </p>
+
+                </div>
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <svg class="icon" width="28" height="28" aria-hidden="true">
+                            <use href="#icon-shield"></use>
+                        </svg>
+                    </div>
+
+                    <h3>Freshness Guarantee</h3>
+
+                    <p>
+                        Not happy with the quality? We replace or refund —
+                        no questions asked.
+                    </p>
+
+                </div>
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <svg class="icon" width="28" height="28" aria-hidden="true">
+                            <use href="#icon-tag"></use>
+                        </svg>
+                    </div>
+
+                    <h3>Best Price Promise</h3>
+
+                    <p>
+                        Transparent pricing with everyday low prices —
+                        no hidden surge charges.
+                    </p>
+
+                </div>
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <svg class="icon" width="28" height="28" aria-hidden="true">
+                            <use href="#icon-headset"></use>
+                        </svg>
+                    </div>
+
+                    <h3>24/7 Support</h3>
+
+                    <p>
+                        Our support team is always awake,
+                        just like your midnight cravings.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="stats-section" id="stats">
+
+        <div class="container2">
+
+            <div class="section-head">
+
+                <span class="eyebrow">By The Numbers</span>
+
+                <h2>Trusted at Scale</h2>
+
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-motorcycle"></i>
+                    </div>
+
+                    <h3>12,000+</h3>
+
+                    <p>Delivery Partners</p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+
+                    <h3>2M+</h3>
+
+                    <p>Happy Customers</p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-box"></i>
+                    </div>
+
+                    <h3>40M+</h3>
+
+                    <p>Orders Delivered</p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                    </div>
+
+                    <h3>85+</h3>
+
+                    <p>Cities Covered</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="signature-section" id="signature-picks">
+
+        <div class="container2">
+
+            <div class="section-head">
+
+                <span class="eyebrow">Signature Picks</span>
+
+                <h2>A Taste of What We Deliver</h2>
+
+                <p>
+                    A pure CSS 3D carousel — hover to pause and
+                    take a closer look.
+                </p>
+
+            </div>
+
+            <div class="carousel">
+
+                <div class="carousel-box">
+
+                    <div class="carousel-card">
+                        <i class="fa-solid fa-seedling"></i>
+                        <h3>Organic Avocados</h3>
+                        <p>Hand-picked, buttery-soft, ready to eat.</p>
+                    </div>
+
+                    <div class="carousel-card">
+                        <i class="fa-solid fa-glass-water"></i>
+                        <h3>Farm Fresh Milk</h3>
+                        <p>Chilled within the hour, delivered daily.</p>
+                    </div>
+
+                    <div class="carousel-card">
+                        <i class="fa-solid fa-bread-slice"></i>
+                        <h3>Artisan Sourdough</h3>
+                        <p>Baked fresh every morning, no preservatives.</p>
+                    </div>
+
+                    <div class="carousel-card">
+                        <i class="fa-solid fa-mug-hot"></i>
+                        <h3>Cold Brew Coffee</h3>
+                        <p>Slow-steeped for 18 hours, bottled cold.</p>
+                    </div>
+
+                    <div class="carousel-card">
+                        <i class="fa-solid fa-jar"></i>
+                        <h3>Golden Raw Honey</h3>
+                        <p>Single-origin, unfiltered, naturally sweet.</p>
+                    </div>
+
+                    <div class="carousel-card">
+                        <i class="fa-solid fa-cheese"></i>
+                        <h3>Alpine Yogurt</h3>
+                        <p>Creamy, probiotic-rich, thick-set daily.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="carousel-hint">
+                Hover over the carousel to pause the rotation.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <section class="reviews-section" id="reviews">
+
+        <div class="container2">
+
+            <div class="section-head">
+
+                <span class="eyebrow">Customer Reviews</span>
+
+                <h2>What People Are Saying</h2>
+
+            </div>
+
+            <div class="review-grid">
+
+                <!-- Review 1 -->
+
+                <div class="review-card">
+
+                    <div class="review-header">
+
+                        <div class="review-avatar">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+
+                        <div>
+                            <h3>Priya Desai</h3>
+                            <span>Verified Customer, Mumbai</span>
+                        </div>
+
+                    </div>
+
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p>
+                        "AEGON has completely replaced my weekly supermarket trips.
+                        Everything arrives fresher than I expect, every time."
+                    </p>
+
+                </div>
+
+                <!-- Review 2 -->
+
+                <div class="review-card">
+
+                    <div class="review-header">
+
+                        <div class="review-avatar">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+
+                        <div>
+                            <h3>Arjun Rao</h3>
+                            <span>Verified Customer, Bengaluru</span>
+                        </div>
+
+                    </div>
+
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p>
+                        "The delivery partners are incredibly professional and
+                        the app experience feels premium from start to finish."
+                    </p>
+
+                </div>
+
+                <!-- Review 3 -->
+
+                <div class="review-card">
+
+                    <div class="review-header">
+
+                        <div class="review-avatar">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+
+                        <div>
+                            <h3>Meera Iyer</h3>
+                            <span>Verified Customer, Pune</span>
+                        </div>
+
+                    </div>
+
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+
+                    <p>
+                        "Quality control is genuinely impressive.
+                        I've never received a bruised fruit or an expired product."
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer class="footer">
+        <a href="#top" class="back-to-top" aria-label="Back to top">
+            <svg class="icon" width="20" height="20" aria-hidden="true" style="transform:rotate(-90deg);">
+                <use href="#icon-arrow-right"></use>
+            </svg>
+        </a>
+
+        <div class="container2 footer-grid">
+
+            <!-- Logo -->
+
+            <div class="footer-col">
+
+                <div class="footer-logo">
+                    <span class="navbar__brand-mark" aria-hidden="true">
+                        <svg class="icon" width="20" height="20">
+                            <use href="#icon-leaf"></use>
+                        </svg>
+                    </span>
+                    <h2>AEGON</h2>
+                </div>
+
+                <p>
+                    Fresh groceries delivered in minutes.
+                    Quality you can trust, speed you can count on.
+                </p>
+
+                <div class="social-links">
+
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+
+                </div>
+
+            </div>
+
+            <!-- Quick Links -->
+
+            <div class="footer-col">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+
+                    <li><a href="about.html">About Us</a></li>
+
+                    <li><a href="products.html">All Products</a></li>
+
+                    <li><a href="offer.html">Today's Offers</a></li>
+
+                    <li><a href="cart.html">My Cart</a></li>
+
+                    <li><a href="login.html">Login / Sign Up</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Categories -->
+
+            <div class="footer-col">
+
+                <h3>Categories</h3>
+
+                <ul>
+
+                    <li><a href="#">Vegetables</a></li>
+
+                    <li><a href="#">Fruits</a></li>
+
+                    <li><a href="#">Dairy</a></li>
+
+                    <li><a href="#">Snacks & Beverages</a></li>
+
+                    <li><a href="#">Personal Care</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Contact -->
+
+            <div class="footer-col">
+
+                <h3>Contact Us</h3>
+
+                <div class="contact-item">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <span>
+                        4th Block, Koramangala,
+                        Bengaluru, India 560034
+                    </span>
+
+                </div>
+
+                <div class="contact-item">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <a href="tel:+911800123456">
+                        +91 1800-123-456
+                    </a>
+
+                </div>
+
+                <div class="contact-item">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <a href="mailto:support@aegon.com">
+                        support@aegon.com
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Newsletter -->
+
+            <div class="footer-col">
+
+                <h3>Newsletter</h3>
+
+                <p>Get fresh deals in your inbox every week.</p>
+
+                <form class="newsletter">
+
+                    <input type="email" placeholder="you@example.com" required>
+
+                    <button type="submit">
+                        Subscribe
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="container2 footer-bottom">
+
+            <div class="payments">
+
+                <span>Visa</span>
+
+                <span>Mastercard</span>
+
+                <span>UPI</span>
+
+                <span>PayPal</span>
+
+                <span>Apple Pay</span>
+
+            </div>
+
+            <div class="footer-menu">
+
+                <a href="about.html">About</a>
+
+                <a href="products.html">Products</a>
+
+                <a href="offer.html">Offers</a>
+
+            </div>
+
+            <p>
+                © 2026 AEGON Grocery Technologies Pvt. Ltd.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+  <script src="../js/storage.js"></script>
+  <script src="../js/nav.js"></script>
+</body>
+
+</html>
